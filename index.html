@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自我介绍 - 南华大学数据科学与大数据技术</title>
+    <!-- 引入外部资源 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+    
+    <!-- 配置Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        nanhua: '#C2262E', // 南华大学校色-红色
+                        'nanhua-blue': '#003366', // 南华大学辅助色-蓝色
+                        primary: '#165DFF',
+                        data: '#34A853' // 数据科学主题色-绿色
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- 引入自定义CSS -->
+    <link rel="stylesheet" href="1.第一个css.css">
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <header class="sticky top-0 bg-white shadow-sm z-10">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-full bg-nanhua flex items-center justify-center">
+                    <i class="fa fa-database text-white"></i>
+                </div>
+                <span class="font-bold text-nanhua">南华数据科学</span>
+            </a>
+            
+            <nav class="hidden md:flex gap-6">
+                <a href="#about" class="hover:text-nanhua transition-custom">关于我</a>
+                <a href="#school" class="hover:text-nanhua transition-custom">南华大学</a>
+                <a href="#skills" class="hover:text-nanhua transition-custom">专业技能</a>
+                <a href="#algorithms" class="hover:text-nanhua transition-custom">算法展示</a>
+                <a href="#contact" class="hover:text-nanhua transition-custom">联系方式</a>
+            </nav>
+            
+            <button id="mobile-menu-btn" class="md:hidden text-gray-700">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+        
+        <!-- 移动端菜单 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-4 py-2 animate-fade-in">
+            <div class="flex flex-col gap-3 py-2">
+                <a href="#about" class="hover:text-nanhua transition-custom">关于我</a>
+                <a href="#school" class="hover:text-nanhua transition-custom">南华大学</a>
+                <a href="#skills" class="hover:text-nanhua transition-custom">专业技能</a>
+                <a href="#algorithms" class="hover:text-nanhua transition-custom">算法展示</a>
+                <a href="#contact" class="hover:text-nanhua transition-custom">联系方式</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 英雄区 -->
+        <section class="py-16 md:py-24 bg-gradient-to-b from-white to-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+                    <div class="w-full md:w-1/2 animate-fade-in">
+                        <h1 class="text-[clamp(1.8rem,4vw,2.8rem)] font-bold leading-tight mb-4">
+                            你好，我是<span class="text-nanhua">南华大学</span><br>
+                            数据科学与大数据技术<br>大三学生
+                        </h1>
+                        <p class="text-gray-600 text-lg mb-6 max-w-lg">
+                            专注于数据挖掘、机器学习与大数据处理，
+                            热衷于从数据中发现价值，用技术解决实际问题。
+                        </p>
+                        <div class="flex gap-4">
+                            <a href="#algorithms" class="px-5 py-2 bg-nanhua text-white rounded-lg hover:bg-nanhua/90 transition-custom">
+                                查看算法展示
+                            </a>
+                            <a href="#contact" class="px-5 py-2 border border-gray-300 rounded-lg hover:border-nanhua hover:text-nanhua transition-custom">
+                                联系我
+                            </a>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 animate-fade-in delay-100">
+                        <div class="relative">
+                            <img src="https://picsum.photos/id/180/600/400" alt="南华大学数据科学与大数据技术专业学生照片" class="w-full h-auto rounded-xl shadow-md">
+                            <div class="absolute -bottom-3 -right-3 bg-white px-3 py-2 rounded shadow-md border border-gray-100">
+                                <p class="font-bold text-nanhua">数据科学与大数据技术</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 关于我 -->
+        <section id="about" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-2">关于我</h2>
+                    <div class="w-16 h-1 bg-nanhua mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="max-w-3xl mx-auto animate-fade-in">
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        我是南华大学数据科学与大数据技术专业的一名大三学生，对数据分析和机器学习有着浓厚的兴趣。
+                        在校期间，我系统学习了数据处理、挖掘和分析的相关知识，并积极参与数据科学相关的实践项目。
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        我擅长使用Python进行数据处理和建模，熟悉大数据处理框架，能够运用机器学习算法解决实际问题。
+                        我相信数据驱动的决策能够为各行各业带来创新和价值，希望未来能在数据科学领域深耕发展。
+                    </p>
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+                        <div class="bg-gray-50 p-4 rounded-lg text-center">
+                            <div class="text-3xl font-bold text-data mb-1">5+</div>
+                            <div class="text-gray-600 text-sm">数据处理工具</div>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg text-center">
+                            <div class="text-3xl font-bold text-data mb-1">6+</div>
+                            <div class="text-gray-600 text-sm">数据分析项目</div>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg text-center">
+                            <div class="text-3xl font-bold text-data mb-1">3+</div>
+                            <div class="text-gray-600 text-sm">数据竞赛经历</div>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg text-center">
+                            <div class="text-3xl font-bold text-data mb-1">15+</div>
+                            <div class="text-gray-600 text-sm">专业课程</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 南华大学 -->
+        <section id="school" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-2">南华大学</h2>
+                    <div class="w-16 h-1 bg-nanhua mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="flex flex-col md:flex-row gap-8 items-center max-w-4xl mx-auto">
+                    <div class="w-full md:w-2/5 animate-fade-in">
+                        <img src="https://picsum.photos/id/1019/500/300" alt="南华大学校园风光" class="w-full h-auto rounded-xl shadow-md">
+                    </div>
+                    <div class="w-full md:w-3/5 animate-fade-in delay-100">
+                        <h3 class="text-xl font-bold mb-3 text-nanhua-blue">我的大学与专业</h3>
+                        <p class="text-gray-700 mb-4 leading-relaxed">
+                            南华大学是国家工业和信息化部、生态环境部等与湖南省人民政府共建的综合性大学，
+                            位于湖南省衡阳市，拥有深厚的学术底蕴和优秀的师资力量。
+                        </p>
+                        <p class="text-gray-700 mb-4 leading-relaxed">
+                            数据科学与大数据技术专业培养具备大数据处理、分析和应用能力的复合型人才，
+                            课程涵盖数学基础、计算机科学、统计学和数据科学等多个领域。
+                        </p>
+                        
+                        <div class="mt-4">
+                            <h4 class="font-bold mb-2">核心专业课程：</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-white px-3 py-1 rounded-full text-sm border border-gray-200">数据结构与算法</span>
+                                <span class="bg-white px-3 py-1 rounded-full text-sm border border-gray-200">大数据处理技术</span>
+                                <span class="bg-white px-3 py-1 rounded-full text-sm border border-gray-200">机器学习</span>
+                                <span class="bg-white px-3 py-1 rounded-full text-sm border border-gray-200">数据挖掘</span>
+                                <span class="bg-white px-3 py-1 rounded-full text-sm border border-gray-200">Python数据分析</span>
+                                <span class="bg-white px-3 py-1 rounded-full text-sm border border-gray-200">Hadoop与Spark</span>
+                                <span class="bg-white px-3 py-1 rounded-full text-sm border border-gray-200">数据库系统</span>
+                                <span class="bg-white px-3 py-1 rounded-full text-sm border border-gray-200">统计学</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 专业技能 -->
+        <section id="skills" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-2">专业技能</h2>
+                    <div class="w-16 h-1 bg-nanhua mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="max-w-3xl mx-auto">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="animate-fade-in">
+                            <h3 class="text-lg font-bold mb-4 flex items-center">
+                                <i class="fa fa-code text-nanhua mr-2"></i>编程语言与工具
+                            </h3>
+                            <div class="space-y-3">
+                                <div>
+                                    <div class="flex justify-between text-sm mb-1">
+                                        <span>Python (数据分析)</span>
+                                        <span>85%</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2">
+                                        <div class="bg-data h-2 rounded-full" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-sm mb-1">
+                                        <span>SQL 数据库</span>
+                                        <span>80%</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2">
+                                        <div class="bg-data h-2 rounded-full" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-sm mb-1">
+                                        <span>Java</span>
+                                        <span>70%</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2">
+                                        <div class="bg-data h-2 rounded-full" style="width: 70%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-sm mb-1">
+                                        <span>Hadoop / Spark</span>
+                                        <span>65%</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2">
+                                        <div class="bg-data h-2 rounded-full" style="width: 65%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="animate-fade-in delay-100">
+                            <h3 class="text-lg font-bold mb-4 flex items-center">
+                                <i class="fa fa-cogs text-nanhua mr-2"></i>数据科学技能
+                            </h3>
+                            <div class="grid grid-cols-2 gap-3">
+                                <div class="bg-gray-50 p-3 rounded-lg flex items-center gap-2">
+                                    <i class="fa fa-line-chart text-data"></i>
+                                    <span>数据分析</span>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded-lg flex items-center gap-2">
+                                    <i class="fa fa-sitemap text-data"></i>
+                                    <span>机器学习</span>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded-lg flex items-center gap-2">
+                                    <i class="fa fa-database text-data"></i>
+                                    <span>数据处理</span>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded-lg flex items-center gap-2">
+                                    <i class="fa fa-bar-chart text-data"></i>
+                                    <span>数据可视化</span>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded-lg flex items-center gap-2">
+                                    <i class="fa fa-search text-data"></i>
+                                    <span>数据挖掘</span>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded-lg flex items-center gap-2">
+                                    <i class="fa fa-table text-data"></i>
+                                    <span> pandas / NumPy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 算法展示 -->
+        <section id="algorithms" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-2">数据科学算法展示</h2>
+                    <p class="text-gray-600 max-w-md mx-auto">
+                        算法是数据科学的核心工具，以下是我实现的一些经典算法
+                    </p>
+                    <div class="w-16 h-1 bg-nanhua mx-auto rounded-full mt-3"></div>
+                </div>
+                
+                <div class="max-w-4xl mx-auto space-y-8">
+                    <!-- 快速排序 -->
+                    <div class="bg-white rounded-xl shadow-sm p-5 md:p-6 animate-fade-in">
+                        <h3 class="text-xl font-bold mb-3 text-nanhua-blue flex items-center">
+                            <i class="fa fa-sort-amount-asc mr-2"></i>快速排序算法
+                        </h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            快速排序是数据处理中常用的高效排序算法，采用分治法策略，时间复杂度为 O(n log n)。
+                        </p>
+                        <pre class="bg-gray-900 text-gray-100 p-4 rounded-lg text-sm overflow-x-auto"><code class="language-python">def quick_sort(arr):
+    """快速排序算法实现"""
+    if len(arr) <= 1:
+        return arr
+    
+    # 选择基准元素
+    pivot = arr[len(arr) // 2]
+    
+    # 分区：小于、等于、大于基准的元素
+    left = [x for x in arr if x < pivot]
+    middle = [x for x in arr if x == pivot]
+    right = [x for x in arr if x > pivot]
+    
+    # 递归排序并合并结果
+    return quick_sort(left) + middle + quick_sort(right)
+
+# 测试
+if __name__ == "__main__":
+    data = [64, 34, 25, 12, 22, 11, 90]
+    print(f"排序前: {data}")
+    print(f"排序后: {quick_sort(data)}")  # [11, 12, 22, 25, 34, 64, 90]</code></pre>
+                        <button id="quick-sort-btn" class="mt-4 px-4 py-2 bg-primary text-white text-sm rounded hover:bg-primary/90 transition-custom">
+                            运行演示
+                        </button>
+                        <div id="quick-sort-result" class="mt-3 p-3 bg-gray-50 rounded-lg text-sm hidden"></div>
+                    </div>
+                    
+                    <!-- K-means聚类 -->
+                    <div class="bg-white rounded-xl shadow-sm p-5 md:p-6 animate-fade-in delay-100">
+                        <h3 class="text-xl font-bold mb-3 text-nanhua-blue flex items-center">
+                            <i class="fa fa-object-group mr-2"></i>K-means聚类算法
+                        </h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            K-means是数据挖掘中常用的聚类算法，能够将数据集划分为K个不同的簇，时间复杂度为 O(n*k*t)，
+                            其中n是样本数，k是簇数，t是迭代次数。
+                        </p>
+                        <pre class="bg-gray-900 text-gray-100 p-4 rounded-lg text-sm overflow-x-auto"><code class="language-python">import numpy as np
+import random
+
+def k_means(data, k, max_iterations=100):
+    """K-means聚类算法实现"""
+    # 随机选择k个初始质心
+    centroids = random.sample(data, k)
+    
+    for _ in range(max_iterations):
+        # 分配每个点到最近的质心
+        clusters = [[] for _ in range(k)]
+        for point in data:
+            # 计算到每个质心的距离
+            distances = [np.linalg.norm(np.array(point) - np.array(centroid)) 
+                        for centroid in centroids]
+            # 找到最近质心的索引
+            cluster_index = np.argmin(distances)
+            clusters[cluster_index].append(point)
+        
+        # 计算新的质心
+        new_centroids = []
+        for cluster in clusters:
+            if cluster:  # 避免空簇
+                new_centroid = np.mean(cluster, axis=0).tolist()
+                new_centroids.append(new_centroid)
+            else:  # 空簇时保留原来的质心
+                new_centroids.append(centroids[clusters.index(cluster)])
+        
+        # 如果质心不再变化，提前结束
+        if np.allclose(centroids, new_centroids):
+            break
+            
+        centroids = new_centroids
+    
+    return clusters, centroids
+
+# 测试
+if __name__ == "__main__":
+    # 生成测试数据
+    data = [
+        [1, 2], [1, 4], [1, 0],
+        [10, 2], [10, 4], [10, 0],
+        [20, 2], [20, 4], [20, 0]
+    ]
+    
+    clusters, centroids = k_means(data, 3)
+    print("聚类结果:")
+    for i, cluster in enumerate(clusters):
+        print(f"簇 {i+1}: {cluster}")
+        print(f"质心: {centroids[i]}\n")</code></pre>
+                        <button id="kmeans-btn" class="mt-4 px-4 py-2 bg-primary text-white text-sm rounded hover:bg-primary/90 transition-custom">
+                            运行演示
+                        </button>
+                        <div id="kmeans-result" class="mt-3 p-3 bg-gray-50 rounded-lg text-sm hidden"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系方式 -->
+        <section id="contact" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-2">联系方式</h2>
+                    <div class="w-16 h-1 bg-nanhua mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="max-w-md mx-auto animate-fade-in">
+                    <div class="flex flex-col md:flex-row gap-6 justify-center">
+                        <a href="mailto:example@nanhua.edu.cn" class="flex items-center gap-2 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-custom">
+                            <div class="w-10 h-10 rounded-full bg-nanhua/10 flex items-center justify-center text-nanhua">
+                                <i class="fa fa-envelope"></i>
+                            </div>
+                            <span>邮箱: example@nanhua.edu.cn</span>
+                        </a>
+                        <a href="tel:+86123456789" class="flex items-center gap-2 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-custom">
+                            <div class="w-10 h-10 rounded-full bg-nanhua/10 flex items-center justify-center text-nanhua">
+                                <i class="fa fa-phone"></i>
+                            </div>
+                            <span>电话: 123-4567-89</span>
+                        </a>
+                    </div>
+                    
+                    <div class="flex justify-center gap-4 mt-8">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:bg-nanhua hover:text-white transition-custom">
+                            <i class="fa fa-github"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:bg-nanhua hover:text-white transition-custom">
+                            <i class="fa fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:bg-nanhua hover:text-white transition-custom">
+                            <i class="fa fa-kaggle"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-nanhua-blue text-white py-6">
+        <div class="container mx-auto px-4 text-center">
+            <p>© 2023 南华大学数据科学与大数据技术专业 | 个人自我介绍网站</p>
+            <p class="text-sm mt-1 opacity-80">专注于数据科学与大数据技术领域</p>
+        </div>
+    </footer>
+
+    <!-- 引入自定义JavaScript -->
+    <script src="1.第一个js.js"></script>
+</body>
+</html>
